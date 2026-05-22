@@ -1,0 +1,123 @@
+.caddie-view a {
+  color: var(--Tag-Green, #89bf40);
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  text-decoration: none;
+  padding-right: 5px;
+}
+.caddie-view a:hover {
+  color: var(--Tag-Green, #89bf40);
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  text-decoration: none;
+  
+}
+.delete-caddie-btn {
+  padding-bottom: 5px;
+    cursor: pointer;
+    border-left: 0.5px solid  #4A4A4A;
+    padding-left: 8px;
+}
+
+
+.caddie-assign-label {
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px; /* 71.429% */
+  text-transform: capitalize;
+}
+
+.caddie-invite-label {
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px; /* 71.429% */
+  text-transform: capitalize;
+}
+.caddie-none {
+  border-radius: 20px;
+  background: var(--Tag-Gray, #373737);
+  display: inline-flex;
+  padding: 4px 8px;
+  justify-content: center;
+  align-items: center;
+  grid-gap: 4px;
+  gap: 4px;
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+  margin: 0px 15px 15px 0px;
+  cursor: pointer;
+}
+
+.delete-dialog .el-dialog {
+  height: auto;
+  width: 500px;
+  background-color: #222222;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  border-radius: 8px !important;
+}
+
+.delete-dialog .el-dialog .el-dialog__header .el-dialog__title{
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 10px; /* 62.5% */
+}
+
+.delete-dialog .delete-text {
+  color: #fff;
+}
+
+.goaltime-cancel {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  color: #89bf40;
+  flex: none;
+  order: 0;
+  cursor: pointer;
+  flex-grow: 0;
+}
+
+.goaltime-delete {
+  background: #353535 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  padding: 10px 4px !important;
+}
+
+.goaltime-delete > span {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  /* line-height: 140%; */
+  text-align: center;
+  color: #ffffff;
+  padding: 2px 20px !important;
+  display: flex;
+  align-items: center;
+  align-content: center;
+}

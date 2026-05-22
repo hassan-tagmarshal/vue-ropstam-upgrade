@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css?family=Barlow+Condensed");
+@import url("https://fonts.googleapis.com/css?family=Roboto+Condensed");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+.round-report .search-icon{
+    height: 100%;
+    width: 25px;
+    text-align: center;
+    transition: all 0.3s;
+    line-height: 42px ;
+  }
+.report-table .el-table th.el-table__cell.is-leaf:first-child .cell {
+    border-left: none !important;
+    padding: 0px !important;
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+/* .report-table .el-table th.el-table__cell.is-leaf .cell {
+    border-left: 0.5px solid #4a4a4a !important;
+    padding: 0px !important;
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+} */

@@ -1,0 +1,1655 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto+Condensed");
+
+.goaltime-table > .el-container > .el-header {
+  padding: 0px !important;
+  background-color: #222222;
+  z-index: 100000 !important;
+}
+.custom-scroll .dropdown ul li {
+  padding: 7px !important;
+}
+.goaltime-table .add-edit-dialog .el-dialog .active-time-days .time-days-row-table .el-row {
+  margin: 0px 10px !important;
+}
+/* .vue__time-picker-dropdown ul li, .vue__time-picker .dropdown ul li{
+  color: #fff !important;
+} */
+/* Timepicker Css */
+/* 
+.el-time-panel {
+  border-radius: 4px !important;
+  background: #353535 !important;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2) !important;
+  border: none !important;
+} */
+
+/* .vue__time-picker-dropdown, .vue__time-picker .dropdown{
+  position:unset !important;
+} */
+.vue__time-picker-dropdown .select-list,
+.vue__time-picker .dropdown .select-,
+.vue__time-picker-dropdown,
+.vue__time-picker .dropdown {
+  border-radius: 4px !important;
+  background: #353535 !important;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2) !important;
+  border: none !important;
+}
+.vue__time-picker .dropdown {
+  margin-top: 4px;
+  height: 12em;
+}
+.vue__time-picker {
+  width: auto !important;
+}
+
+.vue__time-picker:focus-visible {
+  outline: none !important;
+}
+
+.cs-form:focus-visible{
+  outline: none !important;
+}
+/* .vue__time-picker input.display-time {
+  width: 100px !important;
+} */
+.vue__time-picker-dropdown ul.apms,
+.vue__time-picker-dropdown ul.minutes,
+.vue__time-picker-dropdown ul.seconds,
+.vue__time-picker .dropdown ul.apms,
+.vue__time-picker .dropdown ul.minutes,
+.vue__time-picker .dropdown ul.seconds {
+  border-left: 0.5px solid #6d6d6d;
+}
+.vue__time-picker-dropdown ul,
+.vue__time-picker .dropdown ul {
+  border-bottom: 0.5px solid #4a4a4a !important;
+}
+
+.vue__time-picker-dropdown ul,
+.vue__time-picker .dropdown ul::-webkit-scrollbar {
+  width: 6px !important;
+  height: 9px !important;
+}
+
+.vue__time-picker-dropdown ul li,
+.vue__time-picker .dropdown ul li.active:not(.disabled) {
+  color: #fff !important;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  /* line-height: 148%; */
+  margin: 0px 10px;
+}
+
+.vue__time-picker-dropdown ul li:not(.hint):not([disabled]):focus,
+.vue__time-picker-dropdown ul li:not(.hint):not([disabled]):hover,
+.vue__time-picker .dropdown ul li:not(.hint):not([disabled]):focus,
+.vue__time-picker .dropdown ul li:not(.hint):not([disabled]):hover {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  background: none !important;
+  /* line-height: 148%; */
+  margin: 0px 10px;
+}
+.vue__time-picker-dropdown ul li,
+.vue__time-picker .dropdown ul li.active {
+  border-radius: 4px !important;
+  border: 1px solid #89bf40 !important;
+  border: 1px solid var(--tag-green, #89bf40) !important;
+  background: #4a4a4a !important;
+  margin: 0px 10px !important;
+  /* padding: 7px; */
+}
+.vue__time-picker-dropdown ul li,
+.vue__time-picker .dropdown ul li {
+  color: #fff !important;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  margin: 0px 10px;
+  /* padding: 7px; */
+  font-weight: 400;
+}
+.vue__time-picker input.display-time,
+.vue__time-picker input.display-time:focus-visible {
+  width: 100px !important;
+  height: 30px !important;
+  background: #3f3e3e !important;
+  border-radius: 4px;
+  color: #fff !important;
+  padding: 0px;
+  border: none !important;
+  outline: -webkit-focus-ring-color auto 0px !important;
+  margin-top: 0px !important;
+}
+/* .time-on-one {
+  border: 1px solid #89bf40 !important;
+} */
+.el-time-panel__btn.confirm {
+  color: var(--tag-green, #89bf40);
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  /* line-height: 140%; */
+}
+
+.input-search-usermanagement input::focus-visible{
+  outline: none !important;
+}
+
+.el-time-spinner__item:hover:not(.disabled):not(.active) {
+  /* border-radius: 4px !important;
+  border: 1px solid var(--tag-green, #89BF40) !important;
+  margin:0px 10px !important; */
+
+  background: unset !important;
+  cursor: pointer !important;
+}
+
+.el-time-spinner__list .active {
+  border-radius: 4px !important;
+  border: 1px solid var(--tag-green, #89bf40) !important;
+  background: #4a4a4a !important;
+  margin: 0px 10px !important;
+}
+
+/* .el-time-spinner__item.active:not(.disabled) {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 148%;
+  margin: 0px 10px;
+} */
+
+.el-time-spinner .el-time-spinner__wrapper:first-child {
+  border-right: 2px solid #6d6d6d !important;
+}
+.el-time-panel__content::after,
+.el-time-panel__content::before {
+  display: none !important;
+}
+.el-time-panel__footer {
+  /* border-radius: 4px !important; */
+  border-top: #4a4a4a !important;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2) !important;
+}
+/* .el-time-spinner__item {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  margin: 0px 10px;
+
+  font-weight: 400;
+} */
+
+/* .variable-goal-row{
+  align-items: center;
+  display: flex;
+  padding: 10px 0px 16px 5px;
+  justify-content: center;
+} */
+
+.goaltime-heading > p {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  /* identical to box height, or 24px */
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0px !important;
+  padding-left: 5px;
+}
+
+.interaction-breadcrumbs {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+@media screen and (max-width: 991px) and (min-width: 350px) {
+  .interaction-breadcrumbs {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .flex-condition-setting .goal-add-found {
+    margin-top: 10px !important;
+    width: -webkit-fill-available !important;
+  }
+  .active-time-days {
+    width: max-content !important;
+  }
+  .variable-goal-row {
+    align-items: center;
+    display: flex;
+    padding: 10px 0px 16px 5px;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .goaltime-table .add-edit-dialog .el-dialog {
+    width: 85% !important;
+
+    position: relative;
+  }
+  .goaltime-table .bar-main {
+    /* width: 50%; */
+    height: auto !important;
+    /* margin: 10px 0px !important; */
+  }
+  .align-conditions .goal-module-main .goaltime-time {
+    display: flex !important;
+    justify-content: space-between;
+  }
+  .flex-condition-setting {
+    flex-direction: column !important;
+  }
+
+  .goal-module-main-counter.bar-main-counter {
+    margin-top: 1vh !important;
+    margin-left: 203px !important;
+  }
+  .increment-decrement {
+    display: flex !important;
+  }
+}
+@media screen and (max-width: 786px) and (min-width: 350px) {
+  .goaltime-table .delete-dialog .el-dialog {
+    width: 350px !important;
+  }
+  .goaltime-table .conflict-dialog .el-dialog {
+    width: 80% !important;
+  }
+  .edit-user-conflict {
+    text-align: center !important;
+  }
+
+  .days-on {
+    /* margin-left: 75px !important; */
+    padding: 0px !important;
+  }
+}
+
+@media screen and (max-width: 991px) and (min-width: 787px) {
+  .days-on {
+    margin-right: 10px;
+    /* padding-left: 20px; */
+  }
+}
+@media screen and (max-width: 1262px) and (min-width: 991px) {
+  .goaltime-table .add-edit-dialog .el-dialog {
+    width: 80% !important;
+  }
+
+}
+@media screen and (max-width: 991px) and (min-width: 350px) {
+  .weekdays-container {
+    flex-wrap: nowrap !important;
+    width: max-content !important;
+    justify-content: start !important;
+  }
+  .time-days-row-table > span {
+    align-items: unset !important;
+  }
+  .weekday {
+    margin: 5px  !important;
+  }
+}
+
+@media screen and (max-width: 991px) and (min-width: 787px) {
+  .goaltime-table .delete-dialog .el-dialog {
+    /* width: 50% !important; */
+  }
+  .goaltime-table .conflict-dialog .el-dialog {
+    width: 50% !important;
+  }
+}
+@media screen and (max-width: 1980px) and (min-width: 1300px) {
+  .goaltime-table .delete-dialog .el-dialog {
+    width: 500px !important;
+  }
+}
+/* .my-custom-row {
+  display: flex;
+  justify-content: space-between;
+} */
+@media screen and (max-width: 1980px) and (min-width: 1560px) {
+  .inner_dialog .el-dialog {
+    background-color: transparent !important;
+    width: 0% !important;
+    height: auto;
+    margin-top: 12vh !important;
+    right: 78px;
+  }
+  /* .increment-decrement {
+    background: #222222;
+    padding: 10px 0px 5px 10px;
+    display: flex !important;
+    justify-content: space-between !important;
+  } */
+  /* .time-on-one {
+    width: 11%;
+  } */
+}
+.variable-goal-row {
+  align-items: center;
+  display: flex;
+  padding: 18px 0px 18px 0px;
+  justify-content: flex-start;
+}
+.variable-goal-row > .block {
+  width: 100%;
+}
+.goaltime-table .goaltime-data-table {
+  overflow-y: scroll;
+  /* overflow-x: scroll; */
+  max-height: 100px;
+}
+
+.goaltime-table .el-table--enable-row-hover .el-table__body tr:hover > td.el-table__cell {
+  background-color: #3f3e3e !important;
+}
+
+.goaltime-table .goaltime-data-table .el-table__body-wrapper::-webkit-scrollbar {
+  width: 5px !important;
+}
+.goaltime-table .el-table th.el-table__cell.is-leaf:last-child .cell {
+  border-left: 0.5px solid #4a4a4a !important;
+  padding: 0px 0px 0px 9px !important;
+}
+.goaltime-table .el-table__header-wrapper {
+  padding: 7px !important;
+}
+/* .goaltime-table .el-table th.el-table__cell.is-leaf:first-child .cell{
+  margin-right: 20px !important;
+} */
+.variable-goal-breadcrumbs-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 5px;
+}
+.variable-goal-search > input {
+  background: #222222;
+  border-radius: 4px;
+  border: none;
+  padding-left: 35px !important;
+  /* width:228px; */
+}
+.el-input:active {
+  border: unset !important;
+}
+.variable-goal-search > input::placeholder {
+  color: #919191;
+}
+.variable-goal-search .el-input__icon {
+  line-height: 35px;
+}
+.goal-add-btn {
+  margin-left: 20px;
+  padding-right: 1px !important;
+}
+.goaltime-table .action-container {
+  /* display: flex;  */
+  align-items: center;
+  padding-left: 9px;
+  white-space: nowrap;
+}
+.goaltime-table .action-edit {
+  color: #89bf40;
+  width: 24px;
+  height: 20px;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 0px 0px 0px 0px !important;
+}
+.goaltime-table .delete-interaction-btn {
+  /* padding: 8px !important; */
+
+  width: 10px;
+  border-left: 1.5px solid #4a4a4a;
+  margin-left: 20px;
+  margin-right: 0px;
+  padding-right: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.vue__time-picker-dropdown ul.apms,
+.vue__time-picker-dropdown ul.minutes,
+.vue__time-picker-dropdown ul.seconds,
+.vue__time-picker .dropdown ul.apms,
+.vue__time-picker .dropdown ul.minutes,
+.vue__time-picker .dropdown ul.seconds {
+  border: none !important;
+}
+.goaltime-table .delete-interaction-btn:focus,
+.goaltime-table .delete-interaction-btn:hover {
+  outline: none;
+  border-color: #4a4a4a !important;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.goaltime-table .conflict-dialog .el-dialog {
+  /* width: 550px; */
+  height: auto;
+  background-color: #222222;
+  border-radius: 10px !important;
+}
+.goaltime-table .conflict-dialog .custom-header {
+  color: #ffffff;
+}
+.goaltime-table .conflict-dialog .header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 700;
+  font-size: 18px;
+  padding-top: 20px;
+}
+.goaltime-table .conflict-dialog .header-content > img {
+  width: 18.308px;
+  height: 24.889px;
+}
+.goaltime-table .conflict-dialog .content {
+  color: #ffffff;
+  padding: 0px 11px 0px 11px;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 170%; /* 23.8px */
+}
+.goaltime-table .conflict-dialog .el-dialog-cutome .conflict-horizontal-line-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ccc;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.goaltime-table .delete-dialog .el-dialog {
+  height: auto;
+  width: 500px;
+  background-color: #222222;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  border-radius: 8px !important;
+}
+/* .goaltime-table .delete-dialog .delete-text{
+  padding-left: 13px;
+} */
+.goaltime-table .delete-dialog .el-dialog__body {
+  color: #ffffff;
+}
+.goaltime-table .add-edit-dialog .el-dialog {
+  /* width: 818px !important; */
+  height: auto !important;
+  /* height: 590px!important; */
+  font-family: "Roboto" !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 10px !important;
+  border-radius: 10px !important;
+  margin-top: 10vh !important;
+  background-color: #222222 !important;
+}
+.inner_dialog .el-dialog {
+  background-color: transparent !important;
+  width: 0% !important;
+  height: auto;
+  margin-top: 12vh !important;
+}
+.inner_dialog .el-dialog__close {
+  display: none;
+}
+.goaltime-table .el-table th.el-table__cell.is-leaf .cell span {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  /* line-height: 100%; */
+}
+.edit-dialog-box .el-dialog {
+}
+.goaltime-table .el-dialog__header {
+  padding: 20px 23px 10px;
+}
+
+.goaltime-table .el-dialog__body {
+  padding: 20px 12px 10px !important;
+}
+
+.goaltime-table .el-dialog__title {
+  color: #ffffff;
+}
+.goal-module-main {
+  border-radius: 10px;
+  margin: 0px !important;
+  position: relative;
+}
+.goal-module-main > .el-input {
+  margin-top: 16px;
+  padding-left: 8px;
+  align-items: center;
+  width: 95%;
+}
+.goal-module-main > .el-input .el-input__inner {
+  background: #4a4a4a;
+}
+.goal-module-main > .el-input .el-input__inner:focus {
+  box-shadow: 0 0 0 1px #89bf40;
+}
+.margin-left-arrow {
+  margin-left: 8px;
+  width: 14px;
+}
+.margin-left-arrow-action {
+  margin-left: 8px;
+  margin-right: 14px;
+}
+.rotate-arrow-accending {
+  transform: rotate(0deg);
+}
+
+.rotate-arrow-decending {
+  transform: rotate(180deg);
+}
+.fixed-column-history .btn {
+  background-color: transparent !important;
+}
+.goal-info-border {
+  border-radius: 10px;
+  margin-right: 14px !important;
+  margin-bottom: 16px;
+}
+.goal-module-main > span {
+  margin-bottom: 20px;
+}
+.goal-module-main-counter {
+  border-radius: 10px;
+  margin: 0px !important;
+  position: absolute;
+  z-index: 2;
+}
+.goal-module-main-counter.bar-main-counter {
+  /* margin-top: -11vh !important; */
+  position: absolute;
+  top: 0px;
+  left: -225px;
+  background: #222222;
+  border-radius: 10px;
+  width: 235px;
+  height: 200px !important;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.25);
+}
+.increment-decrement {
+  background: #222222;
+  padding: 10px 0px 5px 25px;
+}
+.goaltime-table .bar-main {
+  background: #353535;
+  border-radius: 10px;
+  height: 116px;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.25);
+}
+.goal-counter-main {
+  background-color: transparent !important;
+  width: 0px;
+  display: block;
+}
+
+/* .action-line {
+  display: inline-block;
+  width: 10px; 
+  height: 16px;
+  margin-right: 4px;
+  border-left: 1.5px solid #4A4A4A;
+} */
+.rectangle {
+  height: 116px;
+  width: 242px;
+  left: 0px;
+  top: 0px;
+  border-radius: 10px;
+  background-color: #353535; /* Set the desired background color */
+}
+.rectangle > span {
+  margin-bottom: 20px;
+  /* width: 201px;
+  height: 28px; */
+}
+.rectangle > .el-input {
+  margin-top: 20px;
+  padding-left: 10px;
+}
+/* .rectangle > p{
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px
+} */
+.time-day-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.time-day-head > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  margin: 0px 0px 0px 6px !important;
+  padding: 5px 10px 10px;
+  /* identical to box height, or 16px */
+  text-transform: capitalize;
+  color: #ffffff;
+}
+.players-name-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.players-name-left > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  margin: 0px 0px 0px 3px !important;
+  padding: 5px 5px 10px;
+  /* identical to box height, or 16px */
+  text-transform: capitalize;
+  color: #ffffff;
+}
+.goaltime-name-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 13px;
+}
+
+.goaltime-name-left > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  margin: 9px 0px 0px 12px !important;
+  /* padding: 5px 5px 10px; */
+  /* identical to box height, or 16px */
+  text-transform: capitalize;
+  color: #ffffff;
+}
+.players-goal-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.players-goal-left > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  margin: 0px !important;
+  padding: 5px 5px 10px;
+  /* identical to box height, or 16px */
+  text-transform: capitalize;
+  color: #ffffff;
+}
+.players-goal-left > span > {
+  width: 18px;
+  height: 18px;
+}
+
+.players-goal-left > span {
+  color: rgba(255, 255, 255, 1);
+  display: flex;
+  width: 110px;
+  font-size: 12px;
+  justify-content: space-around;
+}
+.description {
+  margin-left: 10px;
+  color: #a4a4a4;
+  font-weight: 400;
+  font-size: 10px;
+}
+
+.goal-add-number {
+  text-align: center;
+  background: #4a4a4a;
+  border-radius: 4px;
+  padding-top: 9px;
+  cursor: pointer;
+  height: 40px;
+  width: 88px;
+}
+.goal-add-found {
+  width: max-content !important;
+}
+.goal-initial-control {
+  display: flex;
+  flex-direction: column;
+  margin: 0px 13px;
+  padding: 10px;
+  background-color: #4A4A4A !important;
+  border-radius: 4px;
+  height: 67px;
+  width: 88px;
+  justify-content: center;
+}
+
+.goal-initial-control > span {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  text-align: center;
+  width: 100%;
+  justify-content: center;
+}
+
+.goal-initial-control > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  text-align: center;
+  margin: 0;
+  color: #ffffff;
+}
+.goal-number-control {
+  display: flex;
+  flex-direction: column;
+  margin: 5px 0px;
+  padding: 10px;
+  background: #353535 !important;
+  border-radius: 4px;
+  height: 64px;
+  width: 88px;
+  justify-content: center;
+  align-items: center;
+}
+
+.goal-number-control > span {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  text-align: center;
+  width: 100%;
+  justify-content: center;
+}
+
+.goal-number-control > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  text-align: center;
+  margin: 0;
+  color: #ffffff;
+}
+.goal-number-control-minute {
+  display: flex;
+  flex-direction: column;
+  margin: 5px 0px;
+  padding: 10px;
+  background: #353535 !important;
+  border-radius: 4px;
+  height: 64px;
+  width: 88px;
+  justify-content: center;
+  align-items: center;
+}
+
+.goal-number-control-minute > span {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  text-align: center;
+  width: 100%;
+  justify-content: center;
+}
+
+.goal-number-control-minute > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  text-align: center;
+  margin: 0;
+  color: #ffffff;
+}
+.styled-input {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  text-align: center;
+  background: #353535 !important;
+  border-radius: 4px;
+  height: 64px;
+  width: 88px;
+  padding: 0;
+  border: none;
+  outline: none;
+}
+
+.styled-input::placeholder {
+  color: #ffffff;
+}
+
+.styled-input::-webkit-inner-spin-button,
+.styled-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.goal-number-control.focused {
+  outline: 2px solid #89bf40;
+}
+.goal-number-control-minute.focused {
+  outline: 2px solid #89bf40;
+}
+
+.goal-minus-number {
+  text-align: center;
+  background: #4a4a4a;
+  border-radius: 4px;
+  padding-top: 9px;
+  cursor: pointer;
+  height: 40px;
+  width: 88px;
+}
+
+.round-time-main > .goal-minus-number {
+  margin: 0px 5px !important;
+}
+
+.control-start-time > p {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 10px;
+  display: flex;
+  align-items: center;
+  text-transform: capitalize;
+  color: #ffffff;
+}
+.active-time-days {
+  /* width: 786px; */
+  height: 315px;
+  background: #353535;
+  border-radius: 10px;
+  overflow: auto;
+  margin: 0px 1px 0 !important;
+  padding-top: 8px;
+}
+.time-days-row {
+  display: flex;
+  position: relative;
+  color: #a4a4a4;
+  /* padding-left: 10px;
+  padding-top: 7px; */
+  /* padding-left: 4px; */
+  margin: 0px 15px !important;
+  border-bottom: 0.5px solid #6d6d6d;
+}
+
+.days-on {
+  margin-left: 0px;
+}
+
+.always-on {
+  /* padding-left: 125px */
+  text-align: -webkit-right;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+.swith-dialog {
+  padding-left: 9px;
+  padding-right: 5px;
+}
+/* .horizontal-line {
+  position: absolute;
+  width: 751px;
+  height: 0px;
+  left: 9px;
+  top: 27px;
+  border: 0.5px solid #6D6D6D;
+}
+.horizontal-line-divider{
+  position: absolute;
+  width: 751px;
+  height: 0px;
+  left: 9px;
+  top: 52px;
+  border: 0.5px solid #6D6D6D;
+} */
+.delete-icon {
+  /* vertical-align: middle; */
+  margin-left: 18px;
+  /* padding-right: 10px; */
+  padding-bottom: 5px;
+  cursor: pointer;
+}
+
+.time-days-row-table {
+  display: flex;
+  position: relative;
+  /* padding-left: 10px; */
+  padding: 10px 0px;
+  border-bottom: 0.5px solid #6d6d6d;
+  margin: 0px 15px !important;
+  align-items: center;
+}
+.time-days-row-table > span {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #a4a4a4;
+  padding: 6px;
+}
+/* .add-icon {
+  padding: 10px;
+  margin-right: 10px;
+} */
+
+.add-icon {
+  cursor: pointer !important;
+  padding: 0px 10px;
+}
+
+.time-delete-icon {
+  cursor: pointer !important;
+  padding: 0px 10px;
+
+}
+.time-on-one {
+  /* width: 11%; */
+  height: 32px;
+  background: #4a4a4a;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #929292;
+  /* padding-left: 14px; */
+}
+.time-on-one .el-input__inner {
+  width: 100%;
+  height: 100%;
+  background: #3f3e3e;
+  border-radius: 4px;
+  color: #929292;
+  padding-left: 0px;
+}
+.time-input .el-input__inner::placeholder {
+  color: #a4a4a4;
+}
+
+.weekdays-container {
+  display: flex;
+  align-items: center;
+  width: -webkit-fill-available ;
+
+  /* justify-content: center; */
+  justify-content: space-between;
+  height: 100%;
+}
+.weekday {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-weight: 400;
+  font-size: 14px;
+  grid-gap: 10px;
+  gap: 10px;
+  width: max-content;
+  height: 22px;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 2px 8px;
+  margin-right: 5px;
+}
+.weekday.selected {
+  background-color: #89bf40;
+}
+.dialog-add-header {
+  display: flex;
+  width: 100%;
+  height: 30px;
+  /* background-color: #929292; */
+  color: #ffffff;
+}
+.dialog-add-header > p {
+  padding: 15px;
+  font-weight: 700;
+  font-size: 16px;
+}
+/* .goaltime-delete{
+  background: #353535 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  padding: 10px 4px !important;
+} */
+
+.goaltime-save {
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  padding: 10px 27px !important;
+}
+.goaltime-save > span {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  text-align: center;
+  color: #ffffff;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+.goaltime-save .save-icon {
+  padding-bottom: 3px;
+  padding-right: 4px;
+}
+.goaltime-delete {
+  background: #353535 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  padding: 10px 4px !important;
+}
+.goaltime-delete > span {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  /* line-height: 140%; */
+  text-align: center;
+  color: #ffffff;
+  padding: 2px 20px !important;
+  display: flex;
+  align-items: center;
+  align-content: center;
+}
+
+.goaltime-delete > span > img {
+padding-right: 10px;
+}
+.goaltime-delete-icon {
+  padding: 0px 4px 2px 0px;
+}
+
+.goaltime-cancel {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  color: #89bf40;
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  cursor: pointer;
+  flex-grow: 0;
+}
+.conflict-edit {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  color: #89bf40;
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  cursor: pointer;
+  flex-grow: 0;
+}
+.delete-cancel {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  color: #89bf40;
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  cursor: pointer;
+  flex-grow: 0;
+}
+.goal-counter-buttons {
+  /* margin-right: 7px; */
+  padding-top: 10px;
+}
+.delete-dialog-buttons {
+  /* margin-right: 16px; */
+  padding-top: 10px;
+}
+
+.goal-module-add {
+  color: white !important;
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  height: 30px;
+  width: 100%;
+  margin-bottom: 5px;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  padding: 4px 18px !important;
+  transition: none !important;
+  outline: none;
+}
+.goal-module-add > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.goal-module-add:hover {
+  /* color: white !important;
+  transition: none !important; */
+  color: white !important;
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  height: 30px;
+  width: 100%;
+  margin-bottom: 5px;
+  padding: 4px 18px !important;
+  /* transition: none !important; */
+  outline: none;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+.goal-module-add img {
+  margin-right: 5px;
+}
+.goal-time-search {
+  margin-top: 6px;
+  margin-left: 10px;
+}
+/* .time-delete-icon {
+  padding: 10px;
+  margin-right: 10px;
+} */
+.data-table-row .el-input--mini .el-input__inner {
+  width: 81px;
+}
+.data-table-row .el-pagination .el-input__suffix {
+  right: -16px;
+}
+
+.goaltime-table .el-dialog-cutome {
+  background: #222222 !important;
+  border-radius: 10px !important;
+  max-width: auto;
+  padding-bottom: 20px;
+  padding-left: 3px;
+  padding-right: 8px;
+}
+.goaltime-table .el-dialog__title {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 10px;
+  color: #ffffff;
+  /* padding-left: 10px; */
+}
+.goaltime-table .padding__title {
+  padding: 25px 0px 14px 17px;
+}
+.goaltime-table .conflict-info-border {
+  background: #353535;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  padding: 15px;
+}
+.goaltime-table .align-conflict-conditions {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #6d6d6d;
+  padding: 10px 0px;
+}
+
+.goaltime-table .no-border {
+  border-bottom: none;
+}
+
+.goaltime-table .user-name {
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0em;
+  color: #ffffff;
+  text-align: left;
+}
+.el-dialog__headerbtn:focus .el-dialog__close,
+.el-dialog__headerbtn:hover .el-dialog__close {
+  /* color: unset; */
+}
+
+.el-dialog__headerbtn .el-dialog__close:hover {
+  color: #909399;
+}
+
+.conflict-dialog .el-dialog__headerbtn .el-dialog__close:hover {
+  color: #909399;
+}
+.conflict-dialog .el-dialog__headerbtn .el-dialog__close {
+  color: #909399;
+}
+.edit-user-conflict {
+  text-align: right !important;
+}
+.el-table .active-days .margin-left-arrow {
+  margin-right: -20px;
+}
+
+.goaltime-table table {
+  padding-right: 10px !important;
+}
+
+/* Timepicker Css */
+
+.el-time-panel {
+  border-radius: 4px !important;
+  background: #353535 !important;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2) !important;
+  border: none !important;
+}
+.el-time-panel__btn.confirm {
+  color: var(--tag-green, #89bf40);
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  /* line-height: 140%; */
+}
+
+.el-time-spinner__item:hover:not(.disabled):not(.active) {
+  /* border-radius: 4px !important;
+  border: 1px solid var(--tag-green, #89BF40) !important;
+  margin:0px 10px !important; */
+
+  background: unset !important;
+  cursor: pointer !important;
+}
+
+.el-time-spinner__list .active {
+  border-radius: 4px !important;
+  border: 1px solid var(--tag-green, #89bf40) !important;
+  background: #4a4a4a !important;
+  margin: 0px 10px !important;
+}
+
+.el-time-spinner__item.active:not(.disabled) {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  /* line-height: 148%; */
+  margin: 0px 10px;
+}
+.el-time-spinner .el-time-spinner__wrapper:first-child {
+  border-right: 2px solid #6d6d6d !important;
+}
+.el-time-panel__content::after,
+.el-time-panel__content::before {
+  display: none !important;
+}
+.el-time-panel__footer {
+  /* border-radius: 4px !important; */
+  border-top: #4a4a4a !important;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2) !important;
+}
+.el-time-spinner__item {
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  margin: 0px 10px;
+
+  font-weight: 400;
+}
+
+/* .switch input:checked + .slider:before {
+      transform: translateX(23px) !important;
+    } */
+.switch .slider.round {
+  border-radius: 34px;
+  /* width: 47px !important; */
+  height: 24px !important;
+}
+.switch .slider.round:before {
+  border-radius: 50%;
+}
+
+/* dialogBoxStyle */
+
+.title-text {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+}
+.title-text-subtitle {
+  font-size: 24px;
+  color: #ffffff;
+}
+.row-notifications {
+  border-bottom: 0.5px solid #4a4a4a;
+  padding-bottom: 20px;
+}
+.div-display-inline-block {
+  display: inline-block;
+}
+.custome-flex {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.padding-icon-left {
+  padding-left: 43px;
+}
+.close-icon {
+  cursor: pointer;
+}
+.body-content {
+  height: 403px;
+  border-radius: 10px;
+  background: #353535;
+  min-width: 697.25px;
+}
+.body-content .time-day-row {
+  border-bottom: 0.5px solid #6d6d6d;
+  margin: 0px 11px !important;
+}
+.padding-left-10 {
+  padding-left: 10px !important;
+}
+.alert-option {
+  padding-top: 15px;
+}
+.text-font-roboto {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+}
+.text-font-14-roboto {
+  font-size: 14px;
+  color: #a4a4a4;
+  font-weight: 400;
+}
+.padding-12 {
+  padding: 12px;
+}
+.left-padding-10 {
+  padding-left: 10px;
+}
+
+.top-right-left-padding-12 {
+  padding: 12px 12px 0px 12px;
+}
+/* .bottom-right-left-padding-12 {
+    padding: 0px 12px 12px 12px;
+  } */
+.right-left-padding-12 {
+  padding: 0px 12px 0px 12px;
+}
+.right-padding-30 {
+  padding-right: 30px;
+}
+.right-padding-18 {
+  padding-right: 18px;
+}
+.time-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 32px !important;
+  width: 80px !important;
+  background: #3f3e3e;
+  border-radius: 4px;
+}
+.padding-5 {
+  padding: 5px;
+}
+.add-item img {
+  cursor: pointer;
+}
+.add-item {
+  margin: 10px !important;
+}
+.body-main-content .time-item {
+  flex-basis: 285px;
+}
+/* .body-main-content .add-item {
+    flex-basis: 55px;
+  } */
+/* .body-main-content .days-item {
+  flex-basis: 715px;
+} */
+/* .days-item span {
+  flex: 1;
+} */
+/* .days-item .wednesday {
+  flex-basis: 15px;
+} */
+/* .days-item .Thursday {
+  flex-basis: 15px;
+} */
+
+.padding-top-7 {
+  padding-top: 7px;
+}
+.padding-bottom-7 {
+  padding-bottom: 7px;
+  height: auto;
+  border-bottom: 0.5px solid #6d6d6d;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+.padding_Alert_text {
+  padding-bottom: 10px;
+}
+.margin-top {
+  margin-top: 10px;
+}
+.el-popper[x-placement^="top"] .popper__arrow::after {
+  border-top-color: #3f3e3e !important;
+}
+@media screen and (max-width: 450px) and (min-width: 350px) {
+  .profile-tab {
+    display: flex;
+    width: max-content !important;
+    background: hsl(0, 0%, 13%);
+    border-radius: 4px;
+    flex-direction: row;
+    align-items: center
+  }
+  
+}
+
+@media screen and (max-width: 1230px) and (min-width: 350px) {
+  .alert-option {
+    overflow: auto;
+    display: flex;
+  }
+  .text__nowrap___ellipsis {
+    overflow: hidden;
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+  }
+}
+.profile-tab {
+  display: flex;
+  width: 310px;
+  padding: 5px;
+  background: hsl(0, 0%, 13%);
+  border-radius: 4px;
+}
+.profile-tab-btn {
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 100%;
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 400 !important;
+  border: none;
+  line-height: 14px !important;
+  padding: 5px !important;
+  color: #fff;
+  text-align: center;
+}
+
+.profile-tab-btn:active {
+  font-weight: 600 !important;
+}
+.time-on-one {
+  width: auto;
+  height: 32px;
+  background: #3f3e3e;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #929292;
+  /* padding-left: 14px; */
+}
+.time-on-one .el-input__inner {
+  width: 100%;
+  height: -webkit-fill-available;
+  background: #3f3e3e;
+  border-radius: 4px;
+  color: #929292;
+  padding: 0px;
+}
+.cs-form .el-date-editor.el-input,
+.el-date-editor.el-input__inner {
+  width: auto !important;
+}
+
+.time-on-one input {
+  background: #4a4a4a !important;
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  border-radius: 4px !important;
+  font-size: 14px;
+  font-style: normal;
+  border: none !important;
+  font-weight: 400;
+}
+.time-on-one input:focus {
+  background: #4a4a4a !important;
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.time-on-one input:focus-visible {
+  background: #4a4a4a !important;
+  border: 1px solid #89bf40 !important;
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+}
+.time-input .el-input__inner::placeholder {
+  color: #a4a4a4;
+}
+.time-on-one .focused {
+  outline: 2px solid #89bf40 !important;
+}
+
+.focusedtime {
+  outline: 2px solid #89bf40 !important;
+  /* background: red; */
+  color: #929292 !important;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px;
+}
+.el-pagination button:hover {
+  color: #fff !important;
+}
+.error-message {
+  color: red;
+  padding-left: 17px;
+  padding-bottom: 10px;
+}

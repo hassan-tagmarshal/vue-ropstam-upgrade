@@ -1,0 +1,710 @@
+/* Interaction Page Module Css */
+@import url("https://fonts.googleapis.com/css?family=Barlow+Condensed");
+@import url("https://fonts.googleapis.com/css?family=Roboto+Condensed");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+.flex-geofence {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.15); */
+}
+
+.active-fence-dialog {
+  height: 35px !important;
+}
+.active-time-geofence-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+.eye-icon-fence {
+  padding-left: 12px !important;
+  color: #a4a4a4;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px; /* 71.429% */
+}
+.add-fence-scroll {
+  height: 135px !important;
+  overflow: auto;
+  padding-right: 7px !important;
+}
+
+.add-fence-scroll::-webkit-scrollbar {
+  width: 5px !important;
+}
+.active-geofenece-switch {
+  display: flex !important;
+  width: 17% !important;
+  /* justify-content: space-around; */
+  align-items: center !important;
+}
+.active-geofenece-switch > p {
+  color: #fff !important;
+  margin: 0px !important;
+  padding-right: 10px !important;
+  font-family: Roboto !important;
+  font-size: 12px !important;
+  font-style: normal !important;
+  font-weight: 700 !important;
+  line-height: 100% !important; /* 12px */
+}
+.active-time-geofence-header > p {
+  color: #fff !important;
+  font-family: Roboto !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  margin: 0px !important;
+  font-weight: 600 !important;
+  line-height: 100% !important; /* 16px */
+  text-transform: capitalize !important;
+}
+.active-fence-dialog > span {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.active-fence-dialog > span > img {
+  width: 18px !important;
+  margin: 0px 5px !important;
+  cursor: pointer !important;
+  height: 18px !important;
+}
+.active-fence-dialog > span > p {
+  color: #a4a4a4 !important;
+  font-family: Roboto !important;
+  font-size: 14px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 10px !important; /* 71.429% */
+  padding-left: 8px !important;
+}
+.time-active-dialog .el-dialog {
+  /* width: 818px !important; */
+  height: auto !important;
+  /* height: 590px!important; */
+  font-family: "Roboto" !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 10px !important;
+  border-radius: 10px !important;
+  margin-top: 10vh !important;
+  background-color: #222222 !important;
+}
+.select-value-geofence input {
+  color: #a4a4a4 !important;
+  font-family: Roboto !important;
+  font-size: 14px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 10px !important; /* 71.429% */
+}
+
+.geofence-text-group {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 14px;
+  padding: 10px 0px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px; /* 71.429% */
+  text-transform: capitalize;
+}
+.active-fence-dialog,
+.active-fence-dialog:hover {
+  border-radius: 4px !important;
+  background: #3f3e3e !important;
+  margin-bottom: 5px !important;
+  border: none !important;
+}
+
+.delete-fence-option {
+  cursor: pointer !important;
+}
+
+.fence-group-check {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+@media only screen and (max-width: 991px) {
+  .fence-group-check {
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 10px;
+  }
+}
+.background-geofence {
+  border-radius: 10px !important;
+  padding: 10px !important;
+  background: #2c2b2b !important;
+  margin-top: 5px !important;
+}
+.alert-option-fence {
+  /* padding-top: 3px !important; */
+  align-items: center !important;
+  display: flex !important;
+}
+.toggle_arrow {
+  transform: rotate(-180deg) !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.arrow-not-rotated {
+  transform: rotate(-360deg) !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.select-value-geofence .el-input__prefix {
+  display: flex !important;
+  align-items: center !important;
+}
+.select-value-geofence .el-input--prefix .el-input__inner {
+  padding-left: 40px !important;
+  background-color: #3f3e3e !important;
+  margin-bottom: unset !important;
+}
+.select-value-geofence .el-input__prefix img {
+  width: 18px !important;
+  margin: 0px 5px !important;
+  cursor: pointer !important;
+  height: 18px !important;
+}
+.fence-name {
+  color: #fff !important;
+  font-family: Barlow Condensed !important;
+  font-size: 20px !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  padding-left: 10px !important;
+  line-height: 100% !important; /* 20px */
+}
+.fence-edit {
+  color: var(--tag-light-gray, #adadad) !important;
+  font-family: Roboto !important;
+  font-size: 14px !important;
+  font-style: normal !important;
+  cursor: pointer !important;
+  font-weight: 400 !important;
+  line-height: 148% !important; /* 20.72px */
+}
+.edit-fence-option {
+  display: flex !important;
+  align-items: flex-end !important;
+}
+.geofence-text-name {
+  color: #ffff !important;
+  font-family: Roboto !important;
+  cursor: pointer;
+  padding-bottom: 10px !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  line-height: 0px !important; /* 0% */
+  margin: 0px !important;
+  text-transform: capitalize !important;
+}
+.geofence-selected-preset {
+  border-radius: 20px;
+  background-color: var(--tag-blue, #0090d0) !important;
+  display: inline-flex;
+  height: 24px !important;
+  width: 130px !important;
+  padding: 5px 15px;
+  margin-right: 5px;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+}
+
+.geofence-preset .el-input__inner {
+  border-radius: 20px;
+  background-color: var(--tag-blue, #0090d0) !important;
+  display: inline-flex;
+  height: 24px !important;
+  width: 130px !important;
+  cursor: pointer;
+  padding: 5px 15px;
+  margin-right: 5px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+}
+
+.geofence-preset .el-input__inner::placeholder {
+  color: #fff !important;
+}
+.geofence-preset {
+  margin-top: 7px;
+}
+.geofence-preset .el-input__icon {
+  line-height: 0px !important;
+}
+.save-fence-tooltip {
+  border-radius: 4px !important;
+  background: var(--tag-green, #89bf40) !important;
+  width: auto !important;
+  height: 28px !important;
+  color: var(--white, #fff);
+  /* margin: 0px 5px; */
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  padding: 4px 20px !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+  border: none !important;
+}
+.save-fence-tooltip:hover {
+  border-radius: 4px !important;
+  background: var(--tag-green, #89bf40) !important;
+
+  border: none !important;
+}
+.save-fence-tooltip span {
+  justify-content: space-around !important;
+  align-items: center !important;
+  display: flex !important;
+  color: var(--White, #fff);
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%; /* 19.6px */
+}
+
+.save-fence-tooltip span:hover {
+  justify-content: space-around !important;
+  align-items: center !important;
+  display: flex !important;
+  color: var(--White, #fff);
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%; /* 19.6px */
+}
+.cancel-fence-tooltip {
+  margin-right: 25px !important;
+}
+.exit-fence {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.fence-border-loop {
+  /* width: 5px; */
+  /* position: absolute; */
+
+  border-left: 5px solid #bc2ecb;
+  margin: 10px 0px;
+  padding-left: 10px;
+  /* background: #BC2ECB; */
+  height: auto;
+  /* left: -5px; */
+  border-radius: 4px;
+}
+
+.not-display-fence {
+  display: none !important;
+}
+/* .el-color-picker__panel .el-color-dropdown__btns .el-button--mini {
+    display: none !important;
+} */
+
+.el-color-picker__trigger {
+  border-radius: 4px !important;
+  border: none !important;
+  position: relative !important;
+  top: -1px !important;
+  height: 43px !important;
+}
+
+.el-color-picker__color {
+  border-radius: 4px !important;
+  border: none !important;
+}
+
+.el-color-picker__color-inner {
+  border-radius: 4px !important;
+}
+.el-color-picker__panel {
+  border-radius: 10px !important;
+  background: #222 !important;
+  box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.25) !important;
+  border: none !important;
+}
+.arrow-border {
+  border-top: 1px solid #4a4a4a;
+
+  padding-top: 5px;
+}
+
+.group-text {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px; /* 71.429% */
+  text-transform: capitalize;
+}
+
+.geofence-color-picker .el-button--text {
+  /* Your custom styles for Cancel button */
+  display: none !important;
+}
+.geofence-color-picker .el-color-dropdown__main-wrapper {
+  margin-bottom: 10px !important;
+}
+
+.geofence-color-picker .el-color-dropdown__btns .el-input {
+  top: 0px !important;
+}
+
+.geofence-color-picker .el-color-dropdown__btns .el-input--mini .el-input__inner {
+  height: 36px !important;
+}
+.geofence-color-picker .el-button--default,
+.geofence-color-picker .el-button--default:hover {
+  /* Your custom styles for Confrim button */
+  border-radius: 4px;
+  background: var(--tag-green, #89bf40);
+  border: none !important;
+  color: var(--white, #fff);
+  padding: 5px 30px !important;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  height: 36px !important;
+  line-height: 140%; /* 19.6px */
+}
+/* Use a custom class to target the color picker icon */
+.geofence-color-picker .el-color-picker__trigger .el-icon-arrow-down::after {
+  background: url("../icons/color-icon.svg") no-repeat center center/cover;
+  /* Adjust icon size, positioning, and other styles as needed */
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  background-size: cover;
+  top: -10px;
+  left: 11px;
+  /* Hide the default content of the icon */
+  content: "";
+}
+/* .geofence-color-picker .el-color-picker__trigger .el-color-picker__color .el-color-picker__color-inner {
+background-color: #BC2ECB !important;
+} */
+
+.switch-fence-flow {
+  display: flex;
+  align-items: center;
+}
+
+.time-active-dialog .el-dialog__body {
+  padding: 10px 20px !important;
+}
+
+.switch-fence-flow > p {
+  color: #fff;
+  margin: 0px !important;
+  font-family: Roboto;
+  padding-right: 10px;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100%; /* 12px */
+}
+.geofence-color-picker .el-color-picker__trigger .el-icon-arrow-down:before {
+  display: none !important;
+}
+.show-fence {
+  border-radius: 4px;
+  background: #3f3e3e;
+  padding: 5px 15px 10px;
+  margin-top: 5px !important;
+}
+.add-fence {
+  color: var(--tag-green, #89bf40);
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 148%; /* 23.68px */
+  text-align: center;
+  padding: 10px 0px;
+  cursor: pointer;
+}
+
+.exit-fence {
+  padding: 20px 0px;
+  text-align: right;
+  color: var(--tag-light-gray, #adadad);
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 148%; /* 20.72px */
+  cursor: pointer;
+  border-top: 1px solid #4a4a4a;
+}
+.vue__time-picker-dropdown .hint,
+.vue__time-picker .dropdown .hint {
+  display: none !important;
+}
+
+.vue__time-picker input.display-time {
+  width: 90px !important;
+}
+.vue__time-picker {
+  width: auto !important;
+}
+
+/* .disable-text-values {
+  pointer-events: none !important;
+} */
+
+/* .disable-values .time-on-one {
+  cursor: not-allowed !important;
+} */
+/* .disable-values .active-days {
+  cursor: not-allowed !important;
+} */
+
+.time-delete-icon {
+  cursor: pointer;
+}
+
+.add-icon {
+  cursor: pointer;
+}
+
+.time-on-one input:focus-visible {
+  outline: -webkit-focus-ring-color auto 0px !important;
+}
+.text-fence-edit {
+  color: var(--Tag-Light-Gray, #adadad);
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  cursor: pointer;
+  line-height: 148%; /* 20.72px */
+  margin: 0px !important;
+  padding-right: 10px !important;
+}
+
+.switch-fence-options {
+  /* width: 15%;
+  display: flex;
+  justify-content: space-between; */
+
+  width: 45%;
+  display: flex;
+  justify-content: space-between;
+}
+.delete-dialog .el-dialog {
+  height: auto;
+  width: 500px;
+  background-color: #222222;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  border-radius: 8px !important;
+}
+
+.delete-dialog .el-dialog__title {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 10px;
+  color: #ffffff;
+}
+
+.delete-dialog .delete-text {
+  color: #fff;
+}
+.toggle-eye-value {
+  background: #3f3e3e !important;
+  margin-top: 1px;
+  cursor: pointer;
+  height: 34px;
+  border-radius: 4px;
+  padding: 3px 5px;
+
+  display: flex;
+  align-items: center;
+}
+
+.toggle-eye-value > p {
+  color: #a4a4a4;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 10px;
+}
+
+.flex-switch-fence {
+  display: flex;
+  align-items: center;
+}
+.fence-text-save {
+  display: flex;
+  justify-content: space-around;
+  width: 145px;
+}
+.flex-geofence-starter {
+  display: flex;
+  align-items: center;
+}
+.show-fence input.el-input__inner {
+  background: #4a4a4a !important;
+}
+
+.show-fence .el-input {
+  top: 0px !important;
+}
+
+.show-fence input.el-input__inner:focus {
+  border: 1px solid#89bf40 !important;
+}
+
+.geofence-text-input input.el-input__inner:focus {
+  border: 1px solid#89bf40 !important;
+}
+.flex-media-geofence {
+  /* display: flex;
+      align-items: center;
+      justify-content: unset;
+      width: auto */
+
+  display: flex;
+  align-items: center;
+  width: 33%;
+  justify-content: flex-end;
+}
+/* Media Query 350px to 991px  */
+@media screen and (max-width: 991px) and (min-width: 876px) {
+  .time-active-dialog .el-dialog {
+    width: 80% !important;
+  }
+}
+
+@media screen and (max-width: 1385px) and (min-width: 992px) {
+  .time-active-dialog .el-dialog {
+    width: 80% !important;
+  }
+}
+
+@media screen and (max-width: 875px) and (min-width: 350px) {
+  .time-active-dialog .el-dialog {
+    width: 85% !important;
+  }
+}
+@media screen and (max-width: 991px) and (min-width: 350px) {
+  .delete-dialog .el-dialog {
+    width: 80% !important;
+  }
+  .edit-fence-group {
+    padding-left: 1rem !important;
+  }
+  .flex-media-geofence {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0px 0px 10px 0px !important;
+  }
+  .option-alert-fixed {
+    flex-direction: column-reverse;
+    padding: 0px !important;
+  }
+  .background-geofence .title-text .el-select {
+    margin-bottom: 5px !important;
+  }
+
+  .select-value-geofence .el-input--prefix {
+    top: 0px !important;
+  }
+
+  .fence-border-loop {
+    top: -40px !important;
+  }
+  .fence-text-save {
+    margin-top: 10px !important;
+  }
+  .edit-fence-option {
+    flex-direction: column;
+  }
+  /* .switch-fence-options {
+    width: -webkit-fill-available;
+    display: flex;
+    justify-content: space-between;
+  } */
+  .main-geofence-management {
+    position: relative;
+    padding-left: 10px !important;
+    padding-top: 85px;
+    width: 385px !important;
+    height: min-content;
+    margin-bottom: 50px;
+  }
+
+  .flex-geofence {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .flex-geofence-starter {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 5px;
+  }
+
+  .fence-group-check {
+    margin: 15px 0px !important;
+  }
+
+  .active-time-geofence-header {
+    flex-direction: column-reverse;
+  }
+  .active-geofenece-switch {
+    width: 100% !important;
+    justify-content: space-between;
+    padding-bottom: 15px !important;
+  }
+}
+.group-footer {
+  display: flex;
+  justify-content: space-between;
+}

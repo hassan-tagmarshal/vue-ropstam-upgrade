@@ -1,0 +1,73 @@
+name: test ci
+
+on:
+  push:
+    branches: [ "staging" ]
+
+jobs:
+  job1_get_servers:
+
+    name: "Deployment setup"
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.setup_matrix.outputs.matrix }}
+
+    steps:
+      - name: Configure SSH
+        id: setup_ssh
+        run: |
+          echo "$(date)"
+          echo "Today's date is $(date)"
+          mkdir -p ~/.ssh/
+          echo "$SSH_KEY" > ~/.ssh/deploy.key
+          chmod 600 ~/.ssh/deploy.key
+          cat >>~/.ssh/config <<END
+          Host deploy
+              HostName $SSH_HOST
+              User $SSH_USER
+              IdentityFile ~/.ssh/deploy.key
+              StrictHostKeyChecking no
+          END
+        env:
+          SSH_USER: ${{ secrets.SSH_USERNAME }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+      - name: List items in server
+        run: ssh deploy 'ls /var'
+      - name: Save json list
+        id: setup_matrix
+        run: echo "matrix=$(ssh deploy 'cat /var/servers_staging.json')" >> $GITHUB_OUTPUT
+      - name: print result
+        run: 'echo "Result from SSH: ${{ steps.setup_matrix.outputs.matrix}}"'
+
+  job2_deploy:
+    name: "Deploy app"
+    needs: job1_get_servers
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: ${{ fromJSON(needs.job1_get_servers.outputs.matrix) }}
+
+    steps:
+      - name: Deploy to ${{ matrix.host }}
+        run: |
+          echo "$(date)"
+          echo "Today's date is $(date)"
+          mkdir -p ~/.ssh/
+          echo "$SSH_KEY" > ~/.ssh/deploy.key
+          chmod 600 ~/.ssh/deploy.key
+          cat >>~/.ssh/config <<END
+          Host deploy
+              HostName $SSH_HOST
+              User $SSH_USER
+              IdentityFile ~/.ssh/deploy.key
+              StrictHostKeyChecking no
+          END
+        env:
+          SSH_USER: ${{ secrets.SSH_USERNAME }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_HOST: ${{ matrix.ip }}
+
+      - name: Deploy app
+        run: ssh deploy 'cd ${{ matrix.path }} && git reset --hard origin/staging && git pull'
+      - name: Install app
+        run: ssh deploy 'cd ${{ matrix.path }} && yarn install && yarn generate'

@@ -1,0 +1,680 @@
+.usermanagement-table .el-dialog {
+  background: #222222 !important;
+  border-radius: 10px !important;
+}
+.usermanagement-main .el-select {
+  width: -webkit-fill-available !important;
+}
+.usermanagement-table .el-table tr {
+  height: 48px !important;
+}
+
+.detail-dialog-box .el-dialog__title {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 10px;
+  /* or 62% */
+
+  color: #ffffff;
+}
+
+.usermanagement-main input.el-input__inner {
+  background: #3f3e3e !important;
+}
+
+.flex-item-input {
+  display: flex;
+
+  align-items: center;
+}
+
+.flex-item-input-edit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-edit-input input.el-input__inner:focus {
+  border: 1px solid #89bf40;
+}
+.permission-dialog .el-dialog__footer {
+  border-top: 0.5px solid #ffff;
+  margin: 0px 15px;
+  padding: 35px 0px 20px !important;
+}
+
+.input-search-usermanagement .el-input__inner {
+  width: 95% !important;
+  background-color: #222222 !important;
+}
+/* .usermanagement-main .interaction-search .el-input__icon {
+  line-height: 50px !important;
+} */
+/* Chrome, Safari, Edge, Opera */
+.usermanagement-table .phone-number-input input::-webkit-outer-spin-button,
+.usermanagement-table .phone-number-input input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+.usermanagement-table .phone-number-input input[type="number"] {
+  -moz-appearance: textfield;
+}
+.usermanagement-table .btn-user-value > button {
+  border-radius: 4px;
+  background: #3f3e3e;
+  height: 40px;
+  text-align: left;
+  padding-left: 15px !important;
+  margin-bottom: 5px !important;
+  border: none !important;
+}
+
+.usermanagement-table .btn-user-value > button > span {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+.usermanagement-table .btn-user-value > button > span > i {
+  transform: rotate(90deg);
+  padding: 0px 10px !important;
+}
+.btn-user-dropdown {
+  background: #3f3e3e;
+  border: none !important;
+  color: #fff !important;
+}
+.btn-user-dropdown li {
+  color: #fff !important;
+}
+.btn-user-dropdown li:hover {
+  background-color: #6d6d6d !important;
+  color: #fff !important;
+}
+.btn-user-dropdown li:active {
+  background-color: #6d6d6d !important;
+  color: #fff !important;
+}
+/* .usermanagement-table .el-table__row:hover {
+  background: #3f3e3e !important;
+  cursor: pointer;
+} */
+/* .usermanagement-table .el-table tr:hover {
+  background-color: #3f3e3e !important;
+} */
+
+.usermanagement-table
+  .el-table--enable-row-hover
+  .el-table__body
+  tr:hover
+  > td.el-table__cell {
+  background-color: unset !important;
+}
+.usermanagement-table .el-table th.el-table__cell.is-leaf .cell {
+  padding: 10px !important;
+}
+
+.usermanagement-table .el-table th.el-table__cell.is-leaf:last-child .cell {
+  border-left: 0.5px solid #4a4a4a !important;
+  padding: 10px !important;
+}
+.usermanagement-table .el-table th.el-table__cell.is-leaf .cell span {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100%;
+}
+.usermanagement-table .scroll-foothills-usermanagement {
+  height: 380px;
+  overflow: auto;
+  border-radius: 10px;
+}
+.usermanagement-switch {
+  height: 55px;
+  display: flex;
+  align-items: center;
+}
+.el-input:active {
+  border: unset !important;
+}
+.usermanagement-table .scroll-foothills-usermanagement::-webkit-scrollbar {
+  width: 5px !important;
+}
+.usermanagement-table .el-table .el-table_1_column_7 {
+  padding-left: 20px !important;
+}
+.usermanagement-table .el-table .el-table_1_column_8 {
+  padding-left: 10px !important;
+}
+.usermanagement-table .el-table th.el-table__cell.is-leaf:first-child .cell {
+  margin-left: 0px !important;
+  padding-left: 10px !important;
+}
+.usermanagement-table .user-edit-input-number input.el-input__inner {
+  background: #3f3e3e !important;
+  height: 38px !important;
+  margin-top: 4px !important;
+  border-radius: 0px 4px 4px 0px;
+}
+
+.usermanagement-table .user-edit-input-number input.el-input__inner:focus {
+  border: 1px solid #89bf40 !important;
+}
+
+.usermanagement-table .user-info-border {
+  background: #4a4a4a;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  padding: 5px;
+}
+.course-heading {
+  padding-right: 15px !important;
+  padding-left: 15px !important;
+}
+.permission-headings {
+  padding-right: 15px !important;
+  padding-left: 15px !important;
+  border-top: 0.5px solid #fff;
+}
+.usermanagement-table .permission-dialog {
+  top: -90px;
+}
+.usermanagement-table .detail-dialog-box {
+  top: -90px;
+}
+.detail-dialog-box-add {
+  top: -90px;
+}
+.usermanagement-table .border-user-top {
+  margin: 15px 20px 15px 3px !important;
+  padding-right: 20px !important;
+  height: 350px;
+  border-radius: 10px;
+  overflow: auto;
+}
+.usermanagement-table .border-user-top::-webkit-scrollbar {
+  width: 5px !important;
+}
+.usermanagement-table .dialog-max {
+  margin-top: 30px !important;
+}
+.usermanagement-table .el-icon-close:before {
+  font-size: 30px !important;
+}
+.usermanagement-table .user-details-border {
+  padding: 15px;
+  border-radius: 10px;
+  background: #353535;
+  box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.15);
+}
+
+.usermanagement-table .permission-settings {
+  background-color: #353535;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.usermanagement-table .foothills-title {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 24px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+/* .usermanagement-table tr:hover {
+  background-color: red !important;
+} */
+
+.permission-row {
+  margin-bottom: 0px;
+  margin-bottom: 15px;
+  border-top: 0.5px solid #ffffff;
+}
+
+.usermanagement-table .permission-main-text {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 11px;
+  /* or 79% */
+  color: #ffffff;
+}
+
+.usermanagement-table .button-visible-dialog {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  cursor: pointer !important;
+  font-size: 14px;
+  line-height: 140%;
+  /* identical to box height, or 20px */
+  /* Tag Green */
+  color: #89bf40;
+}
+.usermanagement-table .user-title-box {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 10px;
+  /* or 62% */
+  color: #ffffff;
+  padding: 40px 10px 0px;
+}
+.usermanagement-table .usermanagement-switch {
+  width: 100%;
+}
+
+.usermanagement-table .display-permission {
+  border-left: 0.5px solid #6d6d6d;
+  padding-left: 15px;
+  margin-left: 15px;
+}
+.usermanagement-table .el-dialog__body {
+  padding: 0px 10px 10px 10px;
+}
+.permission-dialog .el-dialog__header {
+  padding: 20px 20px 0px !important;
+}
+.permission-dialog .el-dialog__title {
+  font-family: "Barlow Condensed" !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  font-size: 24px !important;
+
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+}
+.permission-dialog .permission-course {
+  padding-top: 10px;
+  margin-bottom: 20px !important;
+}
+.permission-dialog .permission-button {
+  background: #e8e9e7;
+  -webkit-touch-callout: none; /* iOS Safari */
+  -webkit-user-select: none; /* Safari */
+  -khtml-user-select: none; /* Konqueror HTML */
+  -moz-user-select: none; /* Old versions of Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+  user-select: none; /* Non-prefixed version, currently
+                                supported by Chrome, Edge, Opera and Firefox */
+}
+
+.permission-dialog .permission-button-two-way {
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 128.571% */
+  padding-left: 20px !important;
+  /* cursor: pointer; */
+}
+.permission-dialog .permission-course > p {
+  display: flex;
+  align-items: center;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 11px;
+  /* or 79% */
+
+  color: #ffffff;
+}
+.permission-dialog .permission-button {
+  background: #222222;
+  border-radius: 20px;
+  width: auto;
+  padding: 0px 15px;
+  margin: 10px !important;
+  height: 35px;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+  /* identical to box height, or 143% */
+
+  color: #ffffff;
+
+  /* Inside auto layout */
+
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+
+  display: flex;
+  /* padding: 7px; */
+  justify-content: space-evenly;
+  /* padding-left: 10px; */
+  align-items: center;
+}
+.permission-dialog .permission-button > img {
+  padding: 0px 10px !important;
+}
+.permission-dialog .permission-button-select {
+  background: #89bf40;
+}
+.permission-dialog .permission-small {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  /* line-height: 10px; */
+  /* or 71% */
+  padding-left: 10px !important;
+  color: #ffffff;
+}
+/* .add-user-block .el-dialog{
+  background-color: #222222 !important;
+  width: 16%;
+} */
+.course-border-inside {
+  border-radius: 0px 0px 10px 10px;
+  background: #4a4a4a;
+  padding-bottom: 15px;
+  box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.25);
+}
+.user-info-border-table {
+  background: #4a4a4a;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.15);
+  padding: 5px;
+}
+
+.expand-row-permission {
+  border-radius: 10px 10px 0px 0px;
+}
+.collapse-row-permission {
+  border-radius: 10px;
+}
+.usermanagement-table .cancel-usermanagement-tooltip {
+  color: var(--tag-light-gray, #adadad);
+  font-family: Roboto;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 132%;
+  background: unset;
+  border: none;
+}
+.usermanagement-table .cancel-usermanagement-tooltip:hover {
+  color: var(--tag-light-gray, #adadad);
+  font-family: Roboto;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 132%;
+  background: unset;
+  border: none;
+}
+
+.usermanagement-table .update-usermanagement-tooltip {
+  border-radius: 4px;
+  background: #89bf40;
+  border: none;
+  padding: 10px 35px !important;
+}
+
+.usermanagement-table .update-usermanagement-tooltip:hover {
+  border-radius: 4px;
+  background: #89bf40;
+  border: none;
+  padding: 10px 35px !important;
+}
+.usermanagement-table .update-usermanagement-tooltip > span {
+  color: var(--white, #fff);
+  text-align: center;
+  font-family: Roboto;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 132%;
+}
+.usermanagement-table .user-name {
+  text-transform: capitalize;
+  color: #ffffff;
+  font-family: "Roboto";
+  /* padding-top: 10px !important; */
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  /* line-height: 100%; */
+}
+
+.usermanagement-table .edit-table {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  cursor: pointer;
+  font-size: 16px;
+  /* padding-top: 10px !important; */
+  line-height: 148%;
+  /* identical to box height, or 24px */
+  /* Tag Green */
+  color: #89bf40;
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.usermanagement-table .align-conditions {
+  display: flex;
+  /* flex-direction: column !important; */
+}
+.usermanagement-table .permission-conditions::-webkit-scrollbar {
+  width: 6px !important;
+  height: 9px !important;
+}
+.usermanagement-table .permission-conditions {
+  display: flex;
+  flex-direction: column !important;
+}
+.usermanagement-table .border-condition {
+  border-bottom: 0.5px solid #6d6d6d;
+  margin: 5px 0px !important;
+}
+
+.usermanagement-table .border-condition-name {
+  margin: 5px 0px !important;
+}
+.usermanagement-table .border-condition-foothills {
+  /* border-top: 0.5px solid #fff; */
+  padding: 30px 0px 0px 0px !important;
+}
+.user-add {
+  color: #fff !important;
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  height: 34px !important;
+  width: 100% !important;
+  font-weight: 400 !important;
+  margin-bottom: 5px !important;
+  padding: 9px 12px !important ;
+}
+.user-add:hover {
+  color: #fff !important;
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  height: 34px !important;
+  font-weight: 400 !important;
+  width: 100% !important;
+  margin-bottom: 5px !important;
+  padding: 9px 12px !important;
+}
+.user-add > span {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.user-add-dialogue {
+  color: #fff !important;
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  height: 37px !important;
+  font-weight: 400 !important;
+  /* width: 100%; */
+  margin-bottom: 5px !important;
+  padding: 0px 15px !important;
+}
+.user-add-dialogue:hover {
+  color: #fff !important;
+  font-weight: 400 !important;
+  background: #89bf40 !important;
+  border-radius: 4px !important;
+  border: none !important;
+  height: 37px !important;
+  /* width: 100%; */
+  margin-bottom: 5px !important;
+  padding: 0px 15px !important ;
+}
+.user-add-dialogue > span {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.user-add-dialogue > span > img {
+  padding-right: 10px !important;
+}
+.usermanagement-table .el-dialog__header {
+  padding: 25px 20px 10px !important;
+}
+
+.user-add > span > img {
+  padding-right: 10px !important;
+}
+.el-dialog__headerbtn:focus .el-dialog__close,
+.el-dialog__headerbtn:hover .el-dialog__close {
+  color: #adadad !important;
+}
+.usermanagement-breadcrumbs-main {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 13px !important;
+}
+
+@media screen and (max-width: 530px) and (min-width: 350px) {
+  .permission-dialog .permission-button {
+    font-size: 12px !important;
+  }
+  .alignment-subhead-active {
+    flex-direction: column !important;
+  }
+  .usermanagement-breadcrumbs-main {
+    justify-content: flex-start !important;
+  }
+}
+@media screen and (max-width: 991px) and (min-width: 350px) {
+  .usermanagement-breadcrumbs-main {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .usermanagement-table .align-conditions {
+    flex-direction: column !important;
+  }
+  .usermanagement-table .el-dialog {
+    width: 95% !important;
+  }
+  .input-search-usermanagement .el-input__inner {
+    width: 100% !important;
+  }
+  .permission-dialog .display-permission {
+    justify-content: left !important;
+    align-items: center !important;
+    border: none !important;
+    padding: 0px !important;
+    margin: 0px !important;
+  }
+  .permission-dialog .display-permission .flex-permission-wrap {
+    justify-content: flex-start !important;
+    align-items: center !important;
+    border: none !important;
+    padding: 0px !important;
+    margin: 0px !important;
+  }
+  .usermanagement-table .display-permission {
+    text-align: left !important;
+  }
+  .permission-dialog .permission-button-two-way {
+    padding-left: 25px !important;
+  }
+  .usermanagement-table .usermanagement-switch {
+    /* border: none !important; */
+    justify-content: left;
+    border-bottom: 0.5px solid #fff !important;
+  }
+  .usermanagement-table .scroll-foothills-usermanagement::-webkit-scrollbar {
+    width: 0px !important;
+  }
+  .permission-dialog .el-dialog__footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 1; /* Ensure the sticky footer stays above other content */
+    padding: 10px !important;
+    margin: 0px !important;
+    border: none !important;
+    text-align: right;
+    border-radius: 10px 10px 0px 0px;
+    background: #4a4a4a;
+    box-shadow: 0px -5px 5px 0px rgba(0, 0, 0, 0.25);
+  }
+  .usermanagement-table .edit-table {
+    /* padding-bottom: 10px !important; */
+    text-align: right !important;
+    /* display: none !important; */
+  }
+  .flex-item-input-edit {
+    display: flex;
+    justify-content: end !important;
+    align-items: center;
+  }
+  .usermanagement-table .border-condition {
+    border: none !important;
+  }
+}
+
+@media screen and (max-width: 1199px) and (min-width: 992px) {
+  .detail-dialog-box .align-conditions {
+    flex-direction: column !important;
+  }
+  .usermanagement-table .edit-table {
+    /* padding-bottom: 10px !important; */
+    text-align: right !important;
+  }
+  .usermanagement-row {
+    align-items: center;
+    display: flex;
+    padding: 20px 0px 20px 0px;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .grid-content.bg-purple-light {
+    padding: 10px 0px 10px 0px;
+  }
+  .input-search-usermanagement .el-input__inner {
+    width: 100% !important;
+  }
+}

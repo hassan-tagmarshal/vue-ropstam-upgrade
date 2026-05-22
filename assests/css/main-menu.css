@@ -1,0 +1,371 @@
+/* Main-Menu Module Module Css */
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Barlow+Condensed");
+@import url("https://fonts.googleapis.com/css?family=Roboto+Condensed");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+html,
+body,
+#__nuxt,
+#__layout,
+#__layout > div,
+.main-menu,
+.container-main-menu,
+.main-menu-head {
+  height: 100% !important;
+}
+
+:deep(.vue__time-picker input.display-time) {
+  outline: none !important;
+}
+
+.hidden {
+  display: none;
+}
+
+.el-header {
+  padding: 0px !important;
+}
+.main-menu-head {
+  padding: 0px !important;
+}
+.main-menu-head > div {
+  /* height: 100% !important; */
+  /* width: 100% !important; */
+}
+.vertical-navbar {
+  /* overflow-y: auto !important;
+  overflow-x: hidden !important; */
+  z-index: 100;
+  /* height: 100% !important; */
+}
+.main-menu-head > .vertical-navbar {
+  background-color: #222 !important;
+}
+/* @media screen and (min-height: 400px)  and  (max-height: 745px) {
+  .main-menu-head > div {
+    height: 100% !important;
+    max-height: 100vh !important;
+    min-height: 190vh !important;
+  }
+} */
+.interaction-mainmenu {
+  display: flex;
+}
+
+.el-container.is-vertical {
+  flex-direction: unset !important;
+}
+/* .set-vertical-navbar{
+  height: 100% !important;
+} */
+.img-map {
+  width: auto !important;
+}
+.main-side-bar {
+  height: 100% !important;
+  background: #222222 !important;
+  border: none;
+  padding-top: 70px !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: auto;
+  /* box-shadow: 0px 5px 5px rgb(0 0 0 / 25%); */
+  /* border-radius: 0px 10px 10px 0px; */
+}
+.learn-premium > span {
+  color: #89bf40;
+}
+
+.map-dashboard-menu {
+  width: auto;
+  display: block !important;
+  border-radius: 5px;
+  position: relative;
+  background: #222;
+  /* margin: 0px 0px 8px 8px; */
+  box-shadow: 0px 5px 5px rgb(0 0 0 / 25%);
+  /* border-radius: 10px 0px 10px 10px; */
+}
+
+.el-map-dashboard {
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(240, 248, 255, 0);
+  /* width: 30px; */
+  top: -53px;
+  /* z-index: -111; */
+  position: absolute;
+  right: 0;
+}
+
+.el-map-menu-deshboard {
+  padding: 10px 12px;
+  background: #222;
+  color: #fff;
+  margin-top: 10px;
+  /* margin-right: 8px; */
+  border-radius: 10px 10px 0px 0px;
+  display: flex;
+  width: 371px;
+  justify-content: space-between;
+  align-items: center;
+}
+.el-map-menu-deshboard > p {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  /* identical to box height, or 24px */
+
+  text-transform: uppercase;
+
+  color: #ffffff;
+}
+.el-map-menu-deshboard > span {
+  width: 180px;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  /* line-height: 100%; */
+  color: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+}
+.main-display-item {
+  height: 100%;
+}
+
+main.el-main.main-menu-head.d-flex {
+  /* height: 100vh !important; */
+  display: flex !important;
+  overflow: auto !important;
+  justify-content: space-between !important;
+  /* align-items: center; */
+}
+main.el-main.main-menu-head.d-flex::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+/* .interaction-sidebar-main {
+  height: max-content !important;
+} */
+@media screen and (max-height: 2222px) and (min-height: 940px) {
+  .container-main-menu {
+    height: 100vh !important;
+  }
+  /* .interaction-sidebar-main {
+    height: 100% !important;
+  } */
+  /* .main-side-bar {
+    height: auto !important;
+  } */
+}
+@media screen and (max-width: 991px) and (min-width: 350px) {
+  .main-side-bar {
+    padding-top: 80px !important;
+  }
+}
+/* .last-side-contact{
+    margin-top: 200px;
+    
+} */
+.interaction-sidebar-main {
+  /* box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5); */
+  transition: all 0.5s ease-in-out;
+  background: #222 !important;
+}
+.el-menu-item.is-active {
+  color: #fff;
+  transition: 1.5s;
+}
+.el-menu-item.is-active {
+  transition: 1.5s;
+
+  /* background: #4a4a4a; */
+  border-radius: 4px;
+}
+
+.el-menu-item:focus,
+.el-menu-item:hover {
+  background: #4a4a4a;
+  border-radius: 4px;
+  transition: 1.5s;
+}
+.el-submenu__title:hover {
+  background: #4a4a4a;
+  border-radius: 4px;
+}
+.el-menu-item {
+  color: #fff;
+  transition: 1.5s;
+}
+.el-submenu__title {
+  color: #fff;
+}
+.el-menu-vertical-demo:not(.el-menu--collapse) {
+  padding-top: 70px !important;
+}
+
+.el-menu-vertical-demo:not(.el-menu--collapse) .el-submenu__title {
+  margin: 0px 15px !important;
+}
+.menu-item-main {
+  text-decoration: none !important;
+}
+.el-submenu .el-menu {
+  background: #222222;
+  border: none;
+}
+
+.main-menu-content {
+  /* You can you this for absolute sidebar with Gapetime 
+    display: flex !important; 
+    flex-direction: column !important; 
+    align-items: center !important; 
+    justify-content: space-between !important; 
+    position: absolute !important; 
+  */
+  height: 100% !important;
+  width: -webkit-fill-available !important;
+}
+.map-dashboard {
+  width: 100% !important;
+}
+.el-submenu__title i {
+  color: #ffffff;
+}
+.el-icon-arrow-down:before {
+  content: "\e6e0";
+}
+header.el-header {
+  height: 60px;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+}
+/* .el-submenu.is-opened > .el-submenu__title .el-submenu__icon-arrow {
+  transform: rotateZ(90deg);
+} */
+
+.vt-notification-container {
+  z-index: 10000000 !important;
+}
+
+/* Navbar Mobile */
+@media screen and (max-width: 763px) and (min-width: 365px) {
+  .navbar-collapse {
+    display: block;
+    padding: 0px;
+    background: #000;
+    margin: 0px;
+    width: 205px;
+    height: 100vh;
+    position: relative;
+    left: 170px;
+  }
+
+  .navbar-nav {
+    display: block !important;
+    margin-top: 5px;
+    margin-left: 15px;
+    width: 25px !important;
+    position: absolute;
+  }
+
+  .navbar-nav > .form-inline {
+    margin-top: 15px;
+  }
+  /* .show{
+  display: block;
+  padding: 0px;
+  background: #000 !important;
+  margin: 0px;
+  width: 105px;
+  height: 100vh;
+  position: relative;
+  left: 270px;
+} */
+  #dropdown-dropleft__BV_toggle_ {
+    position: absolute;
+    display: block;
+    margin-top: -10px !important;
+    margin-left: -17px;
+    z-index: 1000000000000000;
+  }
+
+  #dropdown-dropleft__BV_toggle_[aria-expanded="true"] {
+    margin-left: -186px !important;
+  }
+}
+/* Hide Main Navbar  */
+@media screen and (max-width: 763px) {
+  .nav-collapse {
+    display: none !important;
+  }
+}
+.collapsed {
+  position: absolute !important;
+  right: 25px !important;
+}
+
+/* WIDGETS MODAL */
+.widgets-modal {
+  margin-top: 10vh;
+  height: 87vh;
+  width: 27em;
+  background-color: #222222 !important;
+  z-index: 1001 !important;
+  position: relative;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.widgets-modal-heading {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 20px;
+  font-family: Barlow Condensed;
+  font-style: normal;
+  letter-spacing: 1px;
+}
+
+.widgets-modal-subheading {
+  color: white;
+  font-size: 11px;
+}
+
+.widgets-modal-col1 {
+  background-color: #4a4a4a !important;
+  border-radius: 10px;
+  height: 260px;
+}
+.widgets-modal-col2 {
+  background-color: #4a4a4a !important;
+  border-radius: 10px;
+  height: 125px;
+}
+.widgets-modal-col3 {
+  background-color: #4a4a4a !important;
+  border-radius: 10px;
+  height: 65px;
+}
+.widgets-modal-row {
+  display: flex;
+  justify-content: space-around !important;
+}
+
+.primary_heading {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 100%; /* 16px */
+  text-transform: capitalize;
+}

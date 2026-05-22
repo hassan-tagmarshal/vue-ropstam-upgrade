@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css?family=Barlow+Condensed");
+@import url("https://fonts.googleapis.com/css?family=Roboto+Condensed");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+.vd-menu__content {
+  top: 116px !important;
+}
+.calender-timing-schedule .date-picker-tee {
+  width: 200px !important;
+}
+.table-wrapper {
+  background: #222222;
+  /* height: 480px; */
+  border-radius: 8px;
+}
+.header-text {
+  color: white;
+  padding-left: 5px;
+  border-bottom: 0.5px solid #4a4a4a;
+  display: flex;
+  justify-content: space-between;
+}
+.header-text > p {
+  padding: 10px 0px 0px 5px;
+  margin-bottom: 5px;
+}
+
+.header-text > span {
+  display: flex;
+  padding: 8px 7px 0px 0px;
+}
+
+.header-text-group {
+  color: white;
+  padding-left: 5px;
+  border-bottom: 0.5px solid #4a4a4a;
+  display: flex;
+  padding: 10px;
+  align-items: center;
+}
+.header-text-group > p {
+  padding-left: 15px;
+}
+.header-text-group > span {
+  color: var(--White, #FFF);
+text-align: center;
+font-family: Roboto;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+  cursor: pointer;
+}
+
+.hide-complete {
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.row-tag-style {
+  border-radius: 6px;
+  border: 1px solid #fff;
+  background: #4a4a4a;
+  cursor: pointer;
+  width: 44px;
+  height: 37px;
+  align-items: center;
+  justify-content: center !important;
+  display: flex;
+}
+
+.tag-style {
+  border-right: 0.5px solid #4a4a4a !important;
+}
+
+.view-link-tag,
+.view-link-tag:hover {
+  color: var(--Tag-Green, #89bf40);
+  text-align: right;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  text-decoration: none;
+  padding-right: 20px;
+  cursor: pointer;
+}
+
+@media only screen and (min-width: 350px) and (max-width: 991px) {
+  /* styles for screens with a width between 350px and 991px */
+  .time-schedule-breadcrumbs {
+    display: none !important;
+  }
+  @media only screen and (max-width: 991px) and (min-width: 350px) {
+    .max-height-timeschedule {
+      max-height: calc(100vh - 150px) !important;
+      overflow-y: auto !important;
+    }
+  }
+.header-text-group{
+  display: none !important;
+}
+  .time-schedule-row-table {
+    display: none !important;
+  }
+
+  .time-schedule-wrap {
+    display: none !important;
+  }
+  .column-time-schedule {
+    display: none !important;
+  }
+  .switch-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 10px 25px 10px 0px !important;
+  }
+  .switch-mobile .hide-complete {
+    color: #fff;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    background: #353535;
+    padding-right: 10px;
+  }
+
+  .time-schedule-heading {
+    background: #4a4a4a;
+    padding: 10px;
+  }
+
+  .mobile-main-schedule {
+    padding: 65px 0px 0px 0px !important;
+  }
+
+  .mobile-main-schedule::-webkit-scrollbar {
+   height: 0px !important;
+  }
+  .time-schedule-heading > p {
+    color: #fff;
+
+    font-family: Barlow Condensed;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  .time-schedule-heading > small{
+    overflow: hidden;
+    color: #FFF;
+    
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  /* styles for screens with a width of 992 pixels or more */
+  /* Add your styles here */
+
+  .time-schedule-row-mobile {
+    display: none !important;
+  }
+}
